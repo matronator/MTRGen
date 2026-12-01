@@ -616,20 +616,20 @@
         },
         {
             "name": "nette/safe-stream",
-            "version": "v3.0.4",
+            "version": "v3.0.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nette/safe-stream.git",
-                "reference": "f37cf82709f78550e752c599169289b9b73fdca1"
+                "reference": "ef9069d93b8db185f1d090159eeb68dd828860e7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nette/safe-stream/zipball/f37cf82709f78550e752c599169289b9b73fdca1",
-                "reference": "f37cf82709f78550e752c599169289b9b73fdca1",
+                "url": "https://api.github.com/repos/nette/safe-stream/zipball/ef9069d93b8db185f1d090159eeb68dd828860e7",
+                "reference": "ef9069d93b8db185f1d090159eeb68dd828860e7",
                 "shasum": ""
             },
             "require": {
-                "php": "8.0 - 8.5"
+                "php": "8.0 - 8.6"
             },
             "require-dev": {
                 "nette/phpstan-rules": "^1.0",
@@ -680,9 +680,9 @@
             ],
             "support": {
                 "issues": "https://github.com/nette/safe-stream/issues",
-                "source": "https://github.com/nette/safe-stream/tree/v3.0.4"
+                "source": "https://github.com/nette/safe-stream/tree/v3.0.5"
             },
-            "time": "2026-02-23T03:33:58+00:00"
+            "time": "2026-10-28T00:36:04+00:00"
         },
         {
             "name": "nette/utils",
